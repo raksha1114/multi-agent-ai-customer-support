@@ -1,0 +1,162 @@
+# ==========================================
+# Python
+# ==========================================
+
+__pycache__/
+*.py[cod]
+*$py.class
+*.so
+.Python
+*.egg-info/
+.eggs/
+dist/
+build/
+*.egg
+pip-wheel-metadata/
+
+# Virtual Environment
+venv/
+env/
+.venv/
+ENV/
+
+# Python Cache
+.pytest_cache/
+.mypy_cache/
+.ruff_cache/
+.coverage
+coverage.xml
+htmlcov/
+
+# Jupyter Notebook
+.ipynb_checkpoints/
+
+# ==========================================
+# Environment Variables
+# ==========================================
+
+.env
+.env.*
+!.env.example
+
+# ==========================================
+# FastAPI
+# ==========================================
+
+*.log
+
+# ==========================================
+# React / Vite
+# ==========================================
+
+frontend/node_modules/
+frontend/dist/
+frontend/.vite/
+
+# If frontend is opened separately
+node_modules/
+dist/
+
+# npm
+npm-debug.log*
+yarn-debug.log*
+yarn-error.log*
+pnpm-debug.log*
+
+# ==========================================
+# IDE
+# ==========================================
+
+.vscode/
+.idea/
+
+# OS Files
+.DS_Store
+Thumbs.db
+
+# ==========================================
+# MongoDB
+# ==========================================
+
+*.mongodb
+
+# ==========================================
+# Vector Database
+# ==========================================
+
+backend/vectorstore/faiss_index/
+backend/vectorstore/chroma_db/
+backend/vectorstore/*.faiss
+backend/vectorstore/*.pkl
+
+# ==========================================
+# Uploaded Knowledge Base (Generated)
+# ==========================================
+
+backend/uploads/
+
+# ==========================================
+# Logs
+# ==========================================
+
+logs/
+*.log
+
+# ==========================================
+# Temporary Files
+# ==========================================
+
+temp/
+tmp/
+.cache/
+
+# ==========================================
+# Generated Files
+# ==========================================
+
+*.sqlite3
+*.db
+
+# ==========================================
+# Test Coverage
+# ==========================================
+
+.coverage
+coverage/
+
+# ==========================================
+# Secrets
+# ==========================================
+
+*.pem
+*.key
+*.crt
+*.p12
+
+# ==========================================
+# Mac / Linux
+# ==========================================
+
+.AppleDouble
+.LSOverride
+
+# ==========================================
+# Windows
+# ==========================================
+
+Desktop.ini
+ehthumbs.db
+
+# ==========================================
+# Python Packaging
+# ==========================================
+
+*.whl
+
+# ==========================================
+# Miscellaneous
+# ==========================================
+
+*.bak
+*.swp
+*.swo
